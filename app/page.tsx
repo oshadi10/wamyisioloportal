@@ -250,7 +250,7 @@ export default function SchoolPortal() {
   };
 
   const liveAnnouncement = events.find(e => e.type === "moving_announcement")?.title
-    || "📢 School reopens on Tuesday, 25th August 2026.";
+    || "📢 School reopens on Tuesday, 5th January 2027.";
 
   if (view === "student-portal" && loggedInStudent) {
     return (
