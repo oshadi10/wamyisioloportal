@@ -41,7 +41,7 @@ const heroSlides = [
   {
     title: "Islamic Values & Leadership",
     subtitle: "Grounded in faith and discipline, we produce graduates ready for success in this world and the hereafter.",
-    image: "/firstaid.jpg",
+    image: 
   },
 ];
 
