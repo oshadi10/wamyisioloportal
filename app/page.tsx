@@ -26,22 +26,22 @@ const heroSlides = [
   {
     title: "REGIONAL CHAMPION",
     subtitle: "Our Scout Team achieved a remarkable milestone by securing first position in the county and bringing home our first trophy.",
-    image: 
+    
   },
   {
     title: "HEADING TO NATIONALS ON 1ST AUGUST 2026",
     subtitle: "Happy to celebrate our first trophy in Wamy Isiolo high school.",
-    image: "/trophy.jpeg",
+    
   },
   {
     title: "SPORTS",
     subtitle: "One team, one dream! Our sports team takes their last group photo before heading to the competition",
-    image: 
+    
   },
   {
     title: "Islamic Values & Leadership",
     subtitle: "Grounded in faith and discipline, we produce graduates ready for success in this world and the hereafter.",
-    image: 
+    
   },
 ];
 
