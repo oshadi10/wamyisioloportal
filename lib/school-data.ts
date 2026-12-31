@@ -35,7 +35,7 @@ export const lecturers: Lecturer[] = [
   { name: 'Mr. Abdullahi Sama', subject: 'Administration', email: 'manager@wamyisiolcenter.local', password: 'Manager123!', isAdmin: true },
   { name: 'Mr. Guyo Halake', subject: 'Arabic / Islamic Religious Education', email: 'guyo@wamyisiolo.sc.ke', password: 'guyo111' },
   { name: 'Mr. Dennis Kipkoech', subject: 'Mathematics / Physics', email: 'dennis@wamyisiolo.sc.ke', password: 'dennis222' },
-  { name: 'Mr. John Simiyu', subject: 'Kiswahili / History', email: 'john@wamyisiolo.sc.ke', password: 'john373' },
+  { name: 'Mr. John Simiyu', subject: 'Kiswahili / History', email: 'john@wamyisiolo.sc.ke', password: 'john24434' },
   { name: 'Mrs. Selina Ewoi', subject: 'Biology / Agriculture', email: 'selina@wamyisiolo.sc.ke', password: 'selina444' },
   { name: 'Mr. Leonard Kiprotich', subject: 'Biology / Chemistry / General Science', email: 'leonard@wamyisiolo.sc.ke', password: 'leonard15' },
   { name: 'Mr. Rotich Mark', subject: 'English / Literature', email: 'rotich@wamyisiolo.sc.ke', password: 'rotich61' },
