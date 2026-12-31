@@ -24,12 +24,12 @@ type ViewType = "home" | "student-login" | "staff-login" | "student-portal" | "s
 
 const heroSlides = [
   {
-    title: "REGIONAL CHAMPION",
-    subtitle: "Our Scout Team achieved a remarkable milestone by securing first position in the county and bringing home our first trophy.",
+    title: "Wamy Isiolo High School",
+    subtitle: "One Family",
     
   },
   {
-    title: "HEADING TO NATIONALS ON 1ST AUGUST 2026",
+    title: "Scouts",
     subtitle: " Wamy Isiolo high school scout.",
     image: "outdoor.jpg",
   },
