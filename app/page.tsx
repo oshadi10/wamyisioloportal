@@ -30,13 +30,13 @@ const heroSlides = [
   },
   {
     title: "HEADING TO NATIONALS ON 1ST AUGUST 2026",
-    subtitle: "Happy to celebrate our first trophy in Wamy Isiolo high school.",
-    
+    subtitle: " Wamy Isiolo high school scout.",
+    image: "outdoor.jpg",
   },
   {
     title: "SPORTS",
     subtitle: "One team, one dream! Our sports team takes their last group photo before heading to the competition",
-    
+    image: "sports.jpg",
   },
   {
     title: "Islamic Values & Leadership",
